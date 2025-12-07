@@ -1,65 +1,29 @@
-# TypeScript Express Project
+## note
 
-A Node.js project using TypeScript and Express.js for building REST APIs.
-
-## Prerequisites
-
-- Node.js (v16 or higher)
-- npm (Node Package Manager)
-
-## Installation
-
-1. Clone the repository
-   ```bash
-   git clone https://github.com/codermanoj2023/10-nodejs-typescript-project-with-tsup.git
-   ```
-
-### Important points without which we can't use this project
-- tsup
-- typescript
-- tsconfig.json
-
-2. Install dependencies:
+here i am going to learn prisma with postgresql database
+## steps to follow
+- create a new postgresql database on prisma cloud
 ```bash
-npm install
+npx create-db@latest
 ```
 
-## Development
-
-To start the development server with hot-reload:
+or we can try whatever we want with this command
 ```bash
-npm run dev
+npx prisma init --db
 ```
 
-The server will start at `http://localhost:3000` (or the port specified in your .env file)
-
-## Production Build
-
-Build the project:
+## important commands
+- to create prisma client
 ```bash
-npm run build
+npx prisma generate
 ```
 
-Start the production server:
+- to push the schema to database
 ```bash
-npm start
+npx prisma migrate dev --name init
 ```
 
-## Project Structure
-
+- to open prisma studio
+```bash
+npx prisma studio
 ```
-src/
-├── index.ts        # Application entry point
-├── routes/         # API routes
-├── controllers/    # Route controllers
-└── models/         # Data models
-
-dist/               # Compiled JavaScript files
-```
-
-## Scripts
-
-- `npm run dev`: Start development server with hot-reload
-- `npm run build`: Build for production
-- `npm start`: Start production server
-- `npm test`: Run tests
